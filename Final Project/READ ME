@@ -1,0 +1,36 @@
+
+This is Phylum Morgue!
+
+This is a functional version of the main gameplay, however I do plan on coming back to this. Treat it as a demo!
+
+Whats included: 
+- Simple intro scene (low priority)
+- One Organism both parastic and one safe
+- Choice Confirmation
+- Menu scene
+- Game over scene
+
+Side note: For future development....I would love to incorporate a storyline! This project may include tab bits to lore I had.
+
+
+How the game works:
+
+The player will recieve a organisms, the likely hood of the organism being a parasite is 50%
+
+The player will have the guidebook. It is located on the left table on the top. When the player presses this book(which acts as a button)
+it contains an image of the charts of the key structures of the organisms
+
+The player will use this to aid them with figuring out if this organism is a parasite or not.
+
+In order to disect the creature, the user will have to use the tools. The tools is a button located on the the top part of the right table.
+Once tools are selected when the player clicks on the organism, it will cut the organism open, hiding the external image and replacing it with the external image.
+
+After the user is done inspecting the organism, they can pick up the phone located on the bottom of the right table. Once the player clicks on the hone, the nurse will pick up an ask the player if their ready to make their decsion. They player will confirm yes or no if they are ready..(if they are not ready the nurse will be like ok and hang up. If they are ready the dialog continues). The nurse will ask what the verdict is and the player will have two options safe or infected. Based on what the user selects if their verdict is correct they are fine. If the player verdict is wrong, in the case where they said a infected organism is safe, they will get one point added to the missed infected. In the case where they said a safe organism is infected, they will get one point added the missed safe. 
+
+Once all the organisms in the quque have been viewed, if they marked off 1 infected organism as safe they will get the game over ending. If they marked off 1 safe organism as infected, it will get the fired ending. Else if they got everything correct(meaning zero missed safe and zero missed infected), they will get the good ending
+
+USAGE OF AI:
+
+The case where I used AI was for the making me templates for the scenes, such as main menu, intro scene, 
+The section I programmed was the main gameplay, additional scene making, dialog, etc.. basically anything outside of the tempelate I did myself
+I also did all artwork, UI/Visul work myself using procreate
